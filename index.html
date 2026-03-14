@@ -1,9 +1,108 @@
 <!DOCTYPE html>
 <html lang="es">
-<head><title>Boulevard 21 - Mariscos en Progreso</title></head>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boulevard 21 - Mariscos Frescos en Progreso, Yucatán</title>
+    <meta name="description" content="Restaurante Boulevard 21 en el malecón de Progreso. Mariscos, ceviche y más con vista al mar.">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
 <body>
-  <header><h1>Restaurante Boulevard 21</h1></header>
-  <section id="mapa"><!-- Embed Google Maps aquí --></section>
-  <!-- Agrega más secciones -->
-</body>
-</html>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">Boulevard 21</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#menu">Menú</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#galeria">Galería</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#ubicacion">Ubicación</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero bg-primary text-white text-center py-5">
+        <div class="container">
+            <h1 class="display-4 fw-bold">Bienvenidos a Boulevard 21</h1>
+            <p class="lead">Mariscos frescos al inicio del malecón de Progreso, Yucatán. ¡Vista al mar inolvidable!</p>
+            <a href="#menu" class="btn btn-light btn-lg">Ver Menú</a>
+        </div>
+    </section>
+
+    <!-- Menú -->
+    <section id="menu" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Nuestro Menú</h2>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+                        <img src="images/camarones.jpg" class="card-img-top" alt="Camarones Diabla">
+                        <div class="card-body">
+                            <h5>Camarón Diabla</h5>
+                            <p>Deliciosos camarones en salsa picante. $350 MXN</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+                        <img src="images/ceviche.jpg" class="card-img-top" alt="Ceviche">
+                        <div class="card-body">
+                            <h5>Ceviche Mixto</h5>
+                            <p>Fresco del día con limón y cilantro. $250 MXN</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+                        <img src="images/empanizados.jpg" class="card-img-top" alt="Camarones Empanizados">
+                        <div class="card-body">
+                            <h5>Camarones Empanizados</h5>
+                            <p>Crunchy y jugosos. $280 MXN</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galería -->
+    <section id="galeria" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5">Galería</h2>
+            <div class="row">
+                <div class="col-md-4 mb-3"><img src="images/restaurante1.jpg" class="img-fluid rounded" alt="Vista exterior"></div>
+                <div class="col-md-4 mb-3"><img src="images/plato1.jpg" class="img-fluid rounded" alt="Plato estrella"></div>
+                <div class="col-md-4 mb-3"><img src="images/malecón.jpg" class="img-fluid rounded" alt="Vista al mar"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ubicación -->
+    <section id="ubicacion" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Encuéntranos</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <h4>Calle 21 por 80, Centro, Progreso, Yucatán</h4>
+                    <p>Al inicio del malecón tradicional. ¡Estacionamiento disponible!</p>
+                </div>
+                <div class="col-md-6">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3770.573!2d-89.6635422!3d21.2873048!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8f55c2d58379784b%3A0x455cd430ade1d9ce!2sRestaurante%20boulevard%2021!5e0!3m2!1ses!2smx!4v1731470000000" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reseñas -->
+    <section class="py-5 bg-primary text-white">
+        <div class="container">
+            <h2 class="text-center
+
