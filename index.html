@@ -106,3 +106,32 @@
         <div class="container">
             <h2 class="text-center
 
+.hero {
+    background-image: url('../images/malecón-hero.jpg'); /* Agrega tu foto */
+    background-size: cover;
+    background-position: center;
+}
+.card-img-top { height: 200px; object-fit: cover; }
+.navbar-brand { font-size: 1.5rem; }
+.hero {
+    background-image: url('../images/malecón-hero.jpg'); /* Agrega tu foto */
+    background-size: cover;
+    background-position: center;
+}
+.card-img-top { height: 200px; object-fit: cover; }
+.navbar-brand { font-size: 1.5rem; }
+// Smooth scroll para navbar
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+    });
+});
+
+// Form submit (simulado)
+document.querySelector('form').addEventListener('submit', function(e) {
+    e.preventDefault();
+    alert('¡Mensaje enviado! Gracias por contactarnos.');
+});
+
+                
